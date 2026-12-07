@@ -1,18 +1,18 @@
-org: trainwithshubham
+org: sanadivya06
 app: aws-node-http-api-project
 service: aws-node-http-api-project
 frameworkVersion: '3'
 
 provider:
   name: aws
-  runtime: nodejs14.x
-  region: us-east-1
+  runtime: nodejs24.x
+  region: ap-southeast-2
   iamRoleStatements:
     - Effect: Allow
       Action:
         - dynamodb:*
       Resource:
-        - arn:aws:dynamodb:us-east-1:626072240565:table/KaamKaro
+        - arn:aws:dynamodb:ap-southeast-2:010419734366:table/KaamKaro
 
 functions:
   hello:
